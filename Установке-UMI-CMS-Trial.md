@@ -18,7 +18,7 @@ scp имя_файла_на_локальном_компьютере имя_пол
 
 Создаем новый хост, для чего в конфигурацию Apache добавляем строки:
 
-<syntaxhighlight lang="Apache">
+```apache
 DocumentRoot /home/имя_пользователя_на_сервере/www/umi.example.com
 ServerName umi.example.com
 # Адрес администратора и файлы логов можно указать другие, но для начала сойдет
@@ -41,7 +41,6 @@ Require all granted
 <ifmodule mpm_itk_module>
 AssignUserID имя_пользователя_на_сервере имя_группы_на_сервере
 </ifmodule>
-</syntaxhighlight>
 
 После чего не забудьте проверить правильность конфигурации и обновить конфигурацию запущенного Apache (мягкий перезапуск):
 
