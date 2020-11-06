@@ -4,7 +4,7 @@
 
 ## Создаём хост umi.example.com
 
-Системные требования можно посмотреть [здесь|http://help.docs.umi-cms.ru/vvedenie/ustanovka_i_nastrojka/sistemnie_trebovaniya/ ].
+Системные требования можно посмотреть [[здесь|http://help.docs.umi-cms.ru/vvedenie/ustanovka_i_nastrojka/sistemnie_trebovaniya/ ]].
 
 В них нет ничего необычного, внимательно прочесть можно будет, если не заработает. А пока заходим на свой сервер по ssh и заводим корневую директорию для нашего хоста:
 
